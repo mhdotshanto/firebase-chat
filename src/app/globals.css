@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.chat-box::-webkit-scrollbar {
+    width: 0px;
+}
+
+
+.chat-box::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 8px;
+}
+
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 16px;
+}
+
+
+.chat-box::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+}
+
+span.upload-list-inline .ant-upload-list.ant-upload-list-picture-card {
+    display: flex !important;
+    justify-content: start !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: 100% !important;
+    padding: 0 15px !important;
+    position: relative !important;
+}
+
+.ant-upload.ant-upload-select:has(.full-width-input-layover) {
+    width: 100% !important;;
+}
